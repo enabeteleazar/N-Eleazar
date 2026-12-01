@@ -219,3 +219,11 @@ docker-compose.override.yml
 *.sock
 
 .vercel
+
+# Serveur local
+.server.pid
+server.log
+
+# Serveur local
+.server.pid
+server.log
