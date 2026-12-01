@@ -2,7 +2,7 @@
 {
   "name": "n-eleazar",
   "private": true,
-  "version": "1.0.0",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "serve . -l tcp://0.0.0.0:5187 > dev.log 2>&1",
