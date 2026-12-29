@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Chemin absolu vers le fichier README.md
-FILENAME="/srv/git/N-Eleazar/README.md"
+FILENAME="/srv/Projects/webSite/EleazarGit/README.md"
 
 # Vérifier si le fichier README.md existe
 if [[ ! -f $FILENAME ]]; then
@@ -10,7 +10,7 @@ if [[ ! -f $FILENAME ]]; then
 fi
 
 # Vérifier si le fichier words.txt existe
-WORDS_FILE="/srv/git/N-Eleazar/words.txt"
+WORDS_FILE="/srv/Projects/webSite/EleazarGit/words.txt"
 if [[ ! -f $WORDS_FILE ]]; then
     echo "Le fichier $WORDS_FILE n'existe pas."
     exit 1

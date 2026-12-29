@@ -1,23 +1,62 @@
-# Ignorer un fichier spécifique
-*.sh
+# ============================================================
+# COMMON GITIGNORE - HOMEBOX PROJECTS
+# ============================================================
+
+# --- Secrets and environment ---
 .env
-
-node_modules/
-.server.pid
-server.log
-dev.log
-
-# Ignorer un répertoire et son contenu
-dossier_a_exclure/
-venv/
+.env.*
+!.env.example
 *.secret
 *.secrets
+*.pem
+*.key
+*.crt
+*.cert
+vercel.env
 *.local
 
-============================================================
-LOGS / TEMPORARY FILES
-============================================================
+# --- Dependencies ---
+node_modules/
+vendor/
 
+# --- Node.js ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- Build outputs ---
+dist/
+dist-ssr/
+build/
+dev-dist/
+out/
+.next/
+.nuxt/
+.release/
+coverage/
+
+# --- Frontend / frameworks ---
+.vercel/
+.expo/
+.expo-shared/
+.sass-cache/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+pip-wheel-metadata/
+
+# --- Logs and temporary files ---
 *.log
 *.tmp
 *.temp
@@ -27,168 +66,70 @@ LOGS / TEMPORARY FILES
 *.old
 *.pid
 *.sock
+.server.pid
+server.log
+dev.log
 
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-PYTHON
-
-pycache/
-*.py[cod]
-*.pyo
-*.egg
-*.egg-info/
-pip-wheel-metadata/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-============================================================
-
-DATABASES / LOCAL DATA
-
-============================================================
-
+# --- Databases and local data ---
 *.db
+*.db-*
 *.sqlite
 *.sqlite3
-
 data/
 Data/
 logs/
+.cache/
 
-============================================================
+# --- Local generated files ---
+generated/
+artifacts/
+*.tsbuildinfo
+tsconfig.tsbuildinfo
 
-IDE / EDITORS
-
-============================================================
-
+# --- IDE / Editors ---
 .idea/
 .vscode/
-
-Keep selected VSCode project configuration if required
-
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
-
 *.suo
 *.njsproj
 *.sln
-*.sw?
+*.ntvs*
 *.sublime-workspace
 
-============================================================
-
-OS / SYSTEM FILES
-
-============================================================
-
+# --- Operating systems ---
 .DS_Store
+.Trashes/
+.AppleDouble
+.LSOverride
 Thumbs.db
 desktop.ini
 
-============================================================
+# --- Docker ---
+docker-compose.override.yml
 
-VERCEL / DEPLOYMENT
-
-============================================================
-
-.vercel/
-.deployment
-
-============================================================
-
-FRONTEND / FRAMEWORK SPECIFIC
-
-============================================================
-
-.expo/
-.expo-shared/
-.sass-cache/
-
-============================================================
-
-TEST / LOCAL DEVELOPMENT
-
-============================================================
-
+# --- Tests ---
 .test/
-tests/.semantic-regression/
-*.test.local
+test-results/
+e2e-results/
+playwright-report/
 
-============================================================
-
-CERTIFICATES / LOCAL KEYS
-
-============================================================
-
-*.pem
-*.key
-*.crt
-*.cert
-
-============================================================
-
-LOCAL CONFIGURATION / GENERATED FILES
-
-============================================================
-
+# --- Local configuration ---
 *.local.json
 *.local.yaml
 *.local.yml
 
-============================================================
+# --- Miscellaneous ---
+*.pid
+*.sock
+*.old
+*.bak
 
-MAC / EDITOR METADATA
-
-============================================================
-
-.Trashes/
-.AppleDouble
-.LSOverride
-Icon?
-
-============================================================
-
-PROJECT-SPECIFIC LOCAL DATA
-
-============================================================
-
-local/
-.local/
-generated/
-artifacts/
-
-============================================================
-
-OPTIONAL: LOCAL AI / MODEL DATA
-
-============================================================
-
+# --- Local AI models ---
 models/
 .cache/models/
 
-============================================================
-
-OPTIONAL: CONTAINERS
-
-============================================================
-
-docker-compose.override.yml
-*.pid
-*.sock
-
-.vercel
-
-# Serveur local
-.server.pid
-server.log
-
-# Serveur local
-.server.pid
-server.log
->>>>>>> release/0.1.0
+# --- Local development ---
+.deployment
